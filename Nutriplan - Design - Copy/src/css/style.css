@@ -1,0 +1,45 @@
+.loading {
+  display: none;
+}
+
+.category-item {
+  transition: all 0.1s ease-in-out !important;
+  border-width: 1px !important;
+}
+
+.cat-pink {
+  background-color: #fef1f2 !important;
+  border-color: #ff495f !important;
+}
+
+.cat-green {
+  background-color: #f2fdf0 !important;
+  border-color: #38d042 !important;
+}
+
+.cat-blue {
+  background-color: #eef8ff !important;
+  border-color: #00bdf9 !important;
+}
+
+.cat-orange {
+  background-color: #fff8ec !important;
+  border-color: #ff8d00 !important;
+}
+
+.cat-gray {
+  background-color: #f9fafb !important;
+  border-color: #7a8699 !important;
+}
+
+.category-item:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+
+
+.big{
+font-size: 30px !important;
+color: #99A1AF !important;  
+}
